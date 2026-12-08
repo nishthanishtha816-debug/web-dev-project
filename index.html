@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Learning Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER + NAVBAR (Flexbox) -->
+  <header class="site-header">
+    <div class="logo">Campus Learning Hub</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <h1>Learn web development, one project at a time</h1>
+      <p>Short, practical courses with weekly assignments and mentor support.</p>
+      <a href="#register" class="btn">Register now</a>
+    </section>
+
+    <!-- COURSES (CSS Grid) -->
+    <section id="courses" class="section">
+      <h2>Our Courses</h2>
+      <div class="course-grid">
+        <article class="card">
+          <h3>HTML Basics</h3>
+          <p>Structure pages with headings, lists, links, images and forms.</p>
+        </article>
+        <article class="card">
+          <h3>CSS Styling</h3>
+          <p>Colors, spacing, Flexbox and Grid to build responsive layouts.</p>
+        </article>
+        <article class="card">
+          <h3>JavaScript</h3>
+          <p>Add interactivity with events, functions and the DOM.</p>
+        </article>
+        <article class="card">
+          <h3>Responsive Design</h3>
+          <p>Make pages look great on phones, tablets and desktops.</p>
+        </article>
+        <article class="card">
+          <h3>Git and GitHub</h3>
+          <p>Track changes and publish your projects online.</p>
+        </article>
+        <article class="card">
+          <h3>Final Project</h3>
+          <p>Build and present a complete website of your own.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEATURES (Flexbox) -->
+    <section class="section features">
+      <h2>Why Learn With Us</h2>
+      <div class="feature-row">
+        <div class="feature">
+          <h3>Hands-on</h3>
+          <p>Write code in every class.</p>
+        </div>
+        <div class="feature">
+          <h3>Mentor support</h3>
+          <p>Get feedback on your assignments.</p>
+        </div>
+        <div class="feature">
+          <h3>Flexible timing</h3>
+          <p>Morning and evening batches.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TABLE -->
+    <section id="schedule" class="section">
+      <h2>Weekly Schedule</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Class timetable for the current batch</caption>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Subject</th>
+              <th>Time</th>
+              <th>Instructor</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td>HTML Basics</td>
+              <td>10:00 AM - 11:30 AM</td>
+              <td>Mr. Sharma</td>
+            </tr>
+            <tr>
+              <td>Tuesday</td>
+              <td>CSS Styling</td>
+              <td>10:00 AM - 11:30 AM</td>
+              <td>Ms. Khan</td>
+            </tr>
+            <tr>
+              <td>Wednesday</td>
+              <td>JavaScript</td>
+              <td>12:00 PM - 1:30 PM</td>
+              <td>Mr. Verma</td>
+            </tr>
+            <tr>
+              <td>Thursday</td>
+              <td>Responsive Design</td>
+              <td>10:00 AM - 11:30 AM</td>
+              <td>Ms. Khan</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td>Git and GitHub</td>
+              <td>2:00 PM - 3:30 PM</td>
+              <td>Mr. Sharma</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="4">Saturday and Sunday: project work and doubt sessions</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <!-- REGISTRATION FORM -->
+    <section id="register" class="section">
+      <h2>Course Registration</h2>
+      <form class="form" action="#" method="post">
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="fullname">Full name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit number" pattern="[0-9]{10}">
+          </div>
+
+          <div class="field">
+            <label for="dob">Date of birth</label>
+            <input type="date" id="dob" name="dob">
+          </div>
+
+          <div class="field">
+            <label for="course">Select course</label>
+            <select id="course" name="course" required>
+              <option value="">-- Choose a course --</option>
+              <option value="html">HTML Basics</option>
+              <option value="css">CSS Styling</option>
+              <option value="js">JavaScript</option>
+              <option value="responsive">Responsive Design</option>
+              <option value="git">Git and GitHub</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" minlength="6" required>
+          </div>
+        </div>
+
+        <fieldset>
+          <legend>Gender</legend>
+          <label class="inline"><input type="radio" name="gender" value="male"> Male</label>
+          <label class="inline"><input type="radio" name="gender" value="female"> Female</label>
+          <label class="inline"><input type="radio" name="gender" value="other"> Other</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferred batch</legend>
+          <label class="inline"><input type="checkbox" name="batch" value="morning"> Morning</label>
+          <label class="inline"><input type="checkbox" name="batch" value="evening"> Evening</label>
+          <label class="inline"><input type="checkbox" name="batch" value="weekend"> Weekend</label>
+        </fieldset>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Anything you want us to know?"></textarea>
+        </div>
+
+        <label class="inline">
+          <input type="checkbox" name="terms" required> I agree to the terms and conditions
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Register</button>
+          <button type="reset" class="btn btn-outline">Clear form</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2>Contact Us</h2>
+      <div class="contact-row">
+        <div>
+          <h3>Address</h3>
+          <p>Aligarh, Uttar Pradesh, India</p>
+        </div>
+        <div>
+          <h3>Email</h3>
+          <p>info@campushub.example</p>
+        </div>
+        <div>
+          <h3>Phone</h3>
+          <p>+91 98765 43210</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Campus Learning Hub. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
